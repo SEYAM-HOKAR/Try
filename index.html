@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>JAMIL MAHMUD JOY | Founder & CEO - ACS</title>
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Rajdhani:wght@300;400;600&display=swap" rel="stylesheet">
+
+<style>
+/* 🔹 আগের সব CSS অপরিবর্তিত রাখা হয়েছে */
+:root{
+  --neon-blue:#00f3ff;
+  --neon-pink:#ff00ff;
+  --matrix-green:#00ff41;
+  --dark-bg:#0a0a0f;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{
+  width:100%;
+  min-height:100vh;
+  overflow-x:hidden;
+}
+body{
+  background:var(--dark-bg);
+  color:#fff;
+  font-family:'Rajdhani',sans-serif;
+  display:flex;
+  justify-content:flex-start;
+  padding:20px 0;
+}
+.cyber-bg{position:fixed;inset:0;z-index:-2}
+.digital-rain{position:fixed;inset:0;z-index:-1;opacity:.1}
+.cyber-card{
+  max-width:500px;
+  margin:auto;
+  background:rgba(10,10,15,.95);
+  border:1px solid var(--neon-blue);
+  border-radius:20px;
+  padding:25px;
+  box-shadow:0 0 40px rgba(0,243,255,.6);
+}
+.profile-header{text-align:center;margin-bottom:20px}
+.logo-container{width:140px;height:140px;margin:0 auto 15px;position:relative}
+.profile-logo{
+  width:100%;height:100%;
+  border-radius:50%;
+  border:3px solid var(--neon-blue);
+}
+.logo-ring{
+  position:absolute;
+  inset:-5px;
+  border:2px dashed var(--neon-blue);
+  border-radius:50%;
+  animation:spin 20s linear infinite;
+}
+@keyframes spin{to{transform:rotate(360deg)}}
+.name{
+  font-family:'Orbitron';
+  font-size:26px;
+  color:var(--neon-blue);
+}
+.title{color:var(--matrix-green)}
+.social-grid{
+  display:grid;
+  grid-template-columns:1fr;
+  gap:12px;
+  margin:20px 0;
+}
+.cyber-btn{
+  padding:14px;
+  border:1px solid var(--neon-blue);
+  border-radius:10px;
+  text-decoration:none;
+  color:#fff;
+  display:flex;
+  justify-content:center;
+  gap:8px;
+}
+.service-section{
+  border:1px solid rgba(0,243,255,.3);
+  border-radius:12px;
+  padding:15px;
+}
+.service-btn{
+  display:flex;
+  gap:10px;
+  padding:12px;
+  border:1px solid var(--neon-blue);
+  border-radius:10px;
+  text-decoration:none;
+  color:#fff;
+}
+.save-contact-btn{
+  width:100%;
+  margin:20px 0;
+  padding:14px;
+  border:none;
+  border-radius:10px;
+  background:#25D366;
+  color:#000;
+  font-weight:bold;
+}
+.info-item{display:flex;gap:10px;margin:12px 0}
+.info-icon{
+  width:35px;height:35px;
+  border-radius:50%;
+  border:1px solid var(--neon-blue);
+  display:flex;align-items:center;justify-content:center;
+}
+.music-player{margin-top:20px}
+.footer{text-align:center;font-size:12px;margin-top:20px;color:#aaa}
+</style>
+</head>
+
+<body>
+
+<canvas class="digital-rain" id="matrixCanvas"></canvas>
+<div class="cyber-bg"></div>
+
+<div class="cyber-card">
+
+<div class="profile-header">
+  <div class="logo-container">
+    <img src="https://i.postimg.cc/WzjQFmQK/Picsart-26-01-31-01-47-10-587.png" class="profile-logo">
+    <div class="logo-ring"></div>
+  </div>
+  <div class="name">JAMIL MAHMUD JOY</div>
+  <div class="title">FOUNDER & CEO, TEAM ACS</div>
+</div>
+
+<div class="social-grid">
+  <a href="https://www.facebook.com/100069070796046/" class="cyber-btn" target="_blank">
+    <i class="fab fa-facebook"></i> Personal Profile
+  </a>
+
+  <a href="https://t.me/AmarCyberSurokkha" class="cyber-btn" target="_blank">
+    <i class="fab fa-telegram"></i> Telegram Channel
+  </a>
+
+  <a href="mailto:acs.helpdesk.ceo@gmail.com" class="cyber-btn">
+    <i class="fas fa-envelope"></i> Email
+  </a>
+</div>
+
+<div class="service-section">
+  <a href="https://wa.me/8801837000066" class="service-btn" target="_blank">
+    <i class="fab fa-whatsapp"></i>
+    Personal WhatsApp
+  </a>
+</div>
+
+<button class="save-contact-btn">Save My Contact</button>
+
+<div class="info-item">
+  <div class="info-icon"><i class="fas fa-map-marker-alt"></i></div>
+  <a href="https://maps.app.goo.gl/Kow3QFqBGMhDaAhM7" target="_blank" style="color:#00ff41">View on Google Maps</a>
+</div>
+
+<div class="info-item">
+  <div class="info-icon"><i class="fas fa-clock"></i></div>
+  <span>24/7 Emergency Support</span>
+</div>
+
+<div class="info-item">
+  <div class="info-icon"><i class="fas fa-user-shield"></i></div>
+  <span>Cybersecurity & Digital Protection</span>
+</div>
+
+<div class="music-player">
+  <iframe src="https://vocaroo.com/embed/1owD40sMhBQD?autoplay=1" style="width:100%;height:70px;border:none"></iframe>
+</div>
+
+<div class="footer">
+  © ACS | Protecting Digital Bangladesh
+</div>
+
+</div>
+
+<script>
+const c=document.getElementById("matrixCanvas"),x=c.getContext("2d");
+function r(){c.width=innerWidth;c.height=innerHeight}
+r();window.onresize=r;
+const l="ACS123456789";const f=14;let d=[];
+function i(){d=[];for(let j=0;j<c.width/f;j++)d[j]=1}
+i();
+setInterval(()=>{
+x.fillStyle="rgba(10,10,15,.05)";
+x.fillRect(0,0,c.width,c.height);
+x.fillStyle="#00ff41";
+x.font=f+"px monospace";
+for(let j=0;j<d.length;j++){
+x.fillText(l[Math.floor(Math.random()*l.length)],j*f,d[j]*f);
+if(d[j]*f>c.height&&Math.random()>.975)d[j]=0;
+d[j]++;
+}},40);
+</script>
+
+</body>
+</html>
